@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Premium Ultrabook",
+    "if": [
+      "budget_high",
+      "portable",
+      "long_battery"
+    ],
+    "then": "recommend:premium_ultrabook",
+    "priority": 5
+  },
+
+  {
+    "name": "Budget_ultrabook",
+    "if": [
+      "budget_low",
+      "office_only",
+      "portable"
+    ],
+    "then": "recommend:budget_ultrabook",
+    "priority": 6
+  },
+  {
+    "name": "gaming",
+    "if": [
+      "budget_high",
+      "gaming"
+    ],
+    "then": "recommend:high_end_gaming_laptop",
+    "priority": 7
+  },
+  {
+    "name": "creative work (portable)",
+    "if": [
+      "creative_work",
+      "portable"
+    ],
+    "then": "spec:ram_16_plus",
+    "priority": 5
+  },
+  {
+    "name": "creative work (display)",
+    "if": [
+      "creative_work",
+      "large_screen"
+    ],
+    "then": "spec:display_15_plus_color_accurate",
+    "priority": 6
+  },
+  {
+    "name": "Travel + battery",
+    "if": [
+      "travel_often",
+      "long_battery"
+    ],
+    "then": "spec:battery_60wh_plus",
+    "priority": 4
+  },
+  {
+    "name": "Os preference mapping",
+    "if": [
+      "pref_os_macos"
+    ],
+    "then": "spec:macos_required",
+    "priority": 4
+  },
+  {
+    "name": "AI acceleration",
+    "if": [
+      "needs_ai_accel"
+    ],
+    "then": "spec:gpu_with_tensor_cores",
+    "priority": 4
+  },
+  {
+    "name": "linux suitability",
+    "if": [
+      "pref_os_linux",
+      "office_only"
+    ],
+    "then": "spec:linux_friendly_hw",
+    "priority": 4
+  },
+  {
+    "name": "other choice",
+    "if": [
+      "budget_low",
+      "gaming"
+    ],
+    "then": "recommend:try a ps5",
+    "priority": 4
+  },
+  {
+    "name": "graphics card",
+    "if": [
+      "budget_high",
+      "gaming"
+    ],
+    "then": "spec:GeForce RTX 4090",
+    "priority": 5
+  }
+]
